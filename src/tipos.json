@@ -1,0 +1,337 @@
+[
+  {
+    "emoji": "💥",
+    "texto": "new",
+    "descricao": "Add something entirely new"
+  },
+  {
+    "emoji": "👌",
+    "texto": "improve",
+    "descricao": "Improve piece of code like refactoring"
+  },
+  {
+    "emoji": "🐛",
+    "texto": "fix bug",
+    "descricao": "Fix a bug — need I say more?"
+  },
+  {
+    "emoji": "📖",
+    "texto": "doc update",
+    "descricao": "Anything documentation related"
+  },
+  {
+    "emoji": "🚀",
+    "texto": "release new version",
+    "descricao": "Release a new version"
+  },
+  {
+    "emoji": "🎉",
+    "texto": "initial commit",
+    "descricao": "initial commit"
+  },
+  {
+    "emoji": "✨",
+    "texto": "new feature",
+    "descricao": "New Feature in the development"
+  },
+  {
+    "emoji": "✅",
+    "texto": "add test case",
+    "descricao": "Adding tests"
+  },
+  {
+    "emoji": "✔️",
+    "texto": "make a test pass",
+    "descricao": "defined tests passed"
+  },
+  {
+    "emoji": "⚡",
+    "texto": "general update and improvement",
+    "descricao": "general Update"
+  },
+  {
+    "emoji": "🎨",
+    "texto": "improve structure / format of the code",
+    "descricao": "improved formatting and structure"
+  },
+  {
+    "emoji": "🔒",
+    "texto": "security fix",
+    "descricao": "security features added"
+  },
+  {
+    "emoji": "🔨",
+    "texto": "refactoring code production",
+    "descricao": "refactoring code"
+  },
+  {
+    "emoji": "➖",
+    "texto": "removing a dependency or a file in the project on package.json",
+    "descricao": "removing dependency from the project"
+  },
+  {
+    "emoji": "➕",
+    "texto": "Adding a dependency or a file in the project on package.json",
+    "descricao": "adding new dependency for the project"
+  },
+  {
+    "emoji": "👌",
+    "texto": "code review",
+    "descricao": "code review changes"
+  },
+  {
+    "emoji": "🚧",
+    "texto": "work in progress (WIP)",
+    "descricao": "working on specific issue/bug"
+  },
+  {
+    "emoji": "🚑",
+    "texto": "critical hotfix",
+    "descricao": "critical Hotfix"
+  },
+  {
+    "emoji": "🚀",
+    "texto": "deploy new version to production",
+    "descricao": "Deploying stuff"
+  },
+  {
+    "emoji": "📈",
+    "texto": "tracking code",
+    "descricao": "tracking code or analytics"
+  },
+  {
+    "emoji": "⏪",
+    "texto": "reverting changes",
+    "descricao": "Reverting changes"
+  },
+  {
+    "emoji": "🔀",
+    "texto": "merging branch into master or develop",
+    "descricao": "Merging branches"
+  },
+  {
+    "emoji": "💩",
+    "texto": "need to improve",
+    "descricao": "Bad Code / needs improv"
+  },
+  {
+    "emoji": "📦",
+    "texto": "config files or packages added",
+    "descricao": "Changes in config files (package.json,pom.xml)"
+  },
+  {
+    "emoji": "👽",
+    "texto": "code from external source",
+    "descricao": "Update code due to external API changes"
+  },
+  {
+    "emoji": "🚚",
+    "texto": "rename/move files or folders related to the project",
+    "descricao": "Move or rename files"
+  },
+  {
+    "emoji": "📄",
+    "texto": "licence",
+    "descricao": "Add or update license"
+  },
+  {
+    "emoji": "🍱",
+    "texto": "assets",
+    "descricao": "Add or update assets"
+  },
+  {
+    "emoji": "♿️",
+    "texto": "accessibility",
+    "descricao": "Improve accessibility"
+  },
+  {
+    "emoji": "💡",
+    "texto": "commenting",
+    "descricao": "Add or update comments in source code"
+  },
+  {
+    "emoji": "🗃",
+    "texto": "database",
+    "descricao": "Perform database related changes"
+  },
+  {
+    "emoji": "💬",
+    "texto": "text literals",
+    "descricao": "Add or update text and literals"
+  },
+  {
+    "emoji": "👥",
+    "texto": "contributors list",
+    "descricao": "Add or update contributor(s)"
+  },
+  {
+    "emoji": "🏗",
+    "texto": "changes that affect the build system or external dependencies",
+    "descricao": "Make architectural changes"
+  },
+  {
+    "emoji": "📱",
+    "texto": "design",
+    "descricao": "Work on responsive design"
+  },
+  {
+    "emoji": "📸",
+    "texto": "snapshots",
+    "descricao": "Add or update snapshots"
+  },
+  {
+    "emoji": "🙈",
+    "texto": "gitignore ignore files",
+    "descricao": "Add or update a .gitignore file"
+  },
+  {
+    "emoji": "⚗",
+    "texto": "experiment new feature",
+    "descricao": "Experiment new things"
+  },
+  {
+    "emoji": "🥅",
+    "texto": "try catch block added",
+    "descricao": "Catching errors"
+  },
+  {
+    "emoji": "✏️",
+    "texto": "fix typo",
+    "descricao": "Fix typos"
+  },
+  {
+    "emoji": "⬇️",
+    "texto": "dependencies",
+    "descricao": "Downgrade dependencies"
+  },
+  {
+    "emoji": "⬆️",
+    "texto": "dependencies",
+    "descricao": "Upgrade dependencies"
+  },
+  {
+    "emoji": "👷",
+    "texto": "ci/cd for github actions or circleci",
+    "descricao": "Add or update CI build system"
+  },
+  {
+    "emoji": "💄",
+    "texto": "update the UI and style files",
+    "descricao": "Add or update the UI and style files"
+  },
+  {
+    "emoji": "🗑️",
+    "texto": "cleaning code",
+    "descricao": "Removing deprecated code"
+  },
+  {
+    "emoji": "🔧",
+    "texto": "configuration files",
+    "descricao": "Add or update configuration files"
+  },
+  {
+    "emoji": "💄",
+    "texto": "work in progress (WIP)",
+    "descricao": "Work in progress"
+  },
+  {
+    "emoji": "👓",
+    "texto": "need to review",
+    "descricao": "Need code review"
+  },
+  {
+    "emoji": "💕",
+    "texto": "thanks for the code",
+    "descricao": "Thanks for the code"
+  },
+  {
+    "emoji": "🐛",
+    "texto": "bug fix related to the project",
+    "descricao": "Fix a bug"
+  },
+  {
+    "emoji": "🐞",
+    "texto": "bug fix related to the project",
+    "descricao": "Fix a bug"
+  },
+  {
+    "emoji": "🐳",
+    "texto": "docker related",
+    "descricao": "Work about Docker"
+  },
+  {
+    "emoji": "📝",
+    "texto": "documentation related to the project and the code",
+    "descricao": "Add or update documentation"
+  },
+  {
+    "emoji": "🚸",
+    "texto": "UX/UI",
+    "descricao": "Improve user experience / usability"
+  },
+  {
+    "emoji": "🥶",
+    "texto": "cache related to the project",
+    "descricao": "Add or update caching"
+  },
+  {
+    "emoji": "🏗️",
+    "texto": "infrastructure related to the project",
+    "descricao": "Make infrastructure changes"
+  },
+  {
+    "emoji": "🎶",
+    "texto": "audio related to the project",
+    "descricao": "Add or update audio"
+  },
+  {
+    "emoji": "📹",
+    "texto": "video related to the project",
+    "descricao": "Add or update video"
+  },
+  {
+    "emoji": "🔊",
+    "texto": "logging related to the project",
+    "descricao": "Add or update logs"
+  },
+  {
+    "emoji": "🔇",
+    "texto": "logging related to the project",
+    "descricao": "Add or update logs"
+  },
+  {
+    "emoji": "🔍",
+    "texto": "search related to the project",
+    "descricao": "Add or update search"
+  },
+  {
+    "emoji": "🏷️",
+    "texto": "version tag related to the project",
+    "descricao": "Add or update version tag"
+  },
+  {
+    "emoji": "🚸",
+    "texto": "accessibility related to the project",
+    "descricao": "Improve accessibility"
+  },
+  {
+    "emoji": "👹",
+    "texto": "security related to the project",
+    "descricao": "Fix security issues"
+  },
+  {
+    "emoji": "🤬",
+    "texto": "hate code",
+    "descricao": "Hate code"
+  },
+  {
+    "emoji": "🤯",
+    "texto": "mind blown",
+    "descricao": "Mind blown"
+  },
+  {
+    "emoji": "🤔",
+    "texto": "thinking",
+    "descricao": "Thinking"
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "name": "the-best-commited-for-vscode",
+  "displayName": "👹 Emojis Commits 🚀🚀🚀",
+  "description": "Emojis for Git Commits 🚀",
+  "version": "0.0.4",
+  "publisher": "EstevamSouza",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/the-best-commited-for-vscode.git"
+  },
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "homepage": "https://github.com/estevam5s/the-best-commited-for-vscode#readme",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "preview": false,
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "bugs": {
+    "url": "https://github.com/estevam5s/the-best-commited-for-vscode/issues"
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  },
+  "engines": {
+    "vscode": "^1.40.0"
+  },
+  "galleryBanner": {
+    "color": "#fad000"
+  },
+  "keywords": [
+    "Emoji Log",
+    "Emojis",
+    "git",
+    "emoji",
+    "commit",
+    "messages"
+  ],
+  "categories": [
+    "Other"
+  ],
+  "icon": "Logo.png",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.the-best-commited-for-vscode",
+        "title": "Emoji Commits ",
+        "icon": {
+          "dark": "images/icon_dark.svg",
+          "light": "images/icon_light.svg"
+        }
+      }
+    ],
+    "menus": {
+      "scm/title": [
+        {
+          "when": "scmProvider == git",
+          "command": "extension.the-best-commited-for-vscode",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "extensionDependencies": [
+    "vscode.git"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onCommand:extension.the-best-commited-for-vscode"
+  ]
+}
