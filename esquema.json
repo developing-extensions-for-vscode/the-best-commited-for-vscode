@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Emoji Commits",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "formato": {
+      "type": "string",
+      "examples": [
+        "emoji-tipo",
+        "tipo-emoji",
+        "tipo",
+        "emoji",
+        "{tipo}{escopo}: {emoji} {assunto}"
+      ],
+      "description": "Como a primeira linha é escrita. Aceita também um modelo próprio com {emoji}, {tipo}, {escopo}, {quebra} e {assunto}."
+    },
+    "limite": {
+      "type": "integer",
+      "minimum": 30,
+      "maximum": 200,
+      "description": "Limite de letras da primeira linha."
+    },
+    "exigirTipo": {
+      "type": "boolean",
+      "description": "Avisar quando falta o tipo da mudança."
+    },
+    "escopos": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Escopos oferecidos. Vazio usa as pastas mudadas e o histórico."
+    },
+    "tipos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "emoji",
+          "tipo"
+        ],
+        "properties": {
+          "emoji": {
+            "type": "string"
+          },
+          "tipo": {
+            "type": "string"
+          },
+          "descricao": {
+            "type": "string"
+          },
+          "en": {
+            "type": "string"
+          },
+          "busca": {
+            "type": "string"
+          },
+          "versao": {
+            "type": "string",
+            "enum": [
+              "major",
+              "minor",
+              "patch",
+              "none"
+            ]
+          }
+        }
+      },
+      "description": "Tipos próprios: emoji, tipo, descricao e versao (major, minor, patch ou none)."
+    },
+    "somenteMeusTipos": {
+      "type": "boolean",
+      "description": "Mostrar só os tipos próprios."
+    },
+    "escopoObrigatorio": {
+      "type": "boolean",
+      "description": "Aceitar só os escopos da lista."
+    }
+  }
+}

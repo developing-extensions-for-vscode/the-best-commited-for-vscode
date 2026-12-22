@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
+      - name: Testar
+        run: npm run testar
       - name: Conferir a extensão
         run: node scripts/verificar.mjs
       - name: Empacotar

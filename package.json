@@ -1,8 +1,8 @@
 {
   "name": "the-best-commited-for-vscode",
-  "displayName": "👹 Emojis Commits 🚀🚀🚀",
-  "description": "Emojis for Git Commits 🚀",
-  "version": "0.0.4",
+  "displayName": "Emoji Commits: Conventional Commits + Gitmoji",
+  "description": "%descricao%",
+  "version": "1.0.0",
   "publisher": "EstevamSouza",
   "license": "MIT",
   "repository": {
@@ -20,37 +20,47 @@
   },
   "preview": false,
   "capabilities": {
-    "virtualWorkspaces": true,
+    "virtualWorkspaces": false,
     "untrustedWorkspaces": {
-      "supported": true
+      "supported": false,
+      "description": "%confianca%"
     }
   },
   "extensionKind": [
-    "ui",
     "workspace"
   ],
   "bugs": {
     "url": "https://github.com/estevam5s/the-best-commited-for-vscode/issues"
   },
   "scripts": {
+    "testar": "node --test testes/*.test.js",
     "verificar": "node scripts/verificar.mjs",
     "empacotar": "npx --yes @vscode/vsce@3 package"
   },
   "engines": {
-    "vscode": "^1.40.0"
+    "vscode": "^1.75.0"
   },
   "galleryBanner": {
-    "color": "#fad000"
+    "color": "#1f1b2e",
+    "theme": "dark"
   },
   "keywords": [
-    "Emoji Log",
-    "Emojis",
+    "commit",
     "git",
     "emoji",
-    "commit",
-    "messages"
+    "gitmoji",
+    "conventional commits",
+    "changelog",
+    "semver",
+    "commit message",
+    "commitlint",
+    "commitizen",
+    "scm",
+    "português"
   ],
   "categories": [
+    "SCM Providers",
+    "Linters",
     "Other"
   ],
   "icon": "Logo.png",
@@ -58,11 +68,95 @@
     "commands": [
       {
         "command": "extension.the-best-commited-for-vscode",
-        "title": "Emoji Commits ",
+        "title": "%cmd.rapido%",
+        "category": "Emoji Commits",
         "icon": {
           "dark": "images/icon_dark.svg",
           "light": "images/icon_light.svg"
-        }
+        },
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.assistente",
+        "title": "%cmd.assistente%",
+        "category": "Emoji Commits",
+        "icon": "$(wand)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.commitar",
+        "title": "%cmd.commitar%",
+        "category": "Emoji Commits",
+        "icon": "$(check)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.reaproveitar",
+        "title": "%cmd.reaproveitar%",
+        "category": "Emoji Commits",
+        "icon": "$(history)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.corrigirUltimo",
+        "title": "%cmd.corrigir%",
+        "category": "Emoji Commits",
+        "icon": "$(edit)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.coautores",
+        "title": "%cmd.coautores%",
+        "category": "Emoji Commits",
+        "icon": "$(person-add)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.changelog",
+        "title": "%cmd.changelog%",
+        "category": "Emoji Commits",
+        "icon": "$(book)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.proximaVersao",
+        "title": "%cmd.versao%",
+        "category": "Emoji Commits",
+        "icon": "$(tag)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.relatorio",
+        "title": "%cmd.relatorio%",
+        "category": "Emoji Commits",
+        "icon": "$(graph)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.gancho",
+        "title": "%cmd.gancho%",
+        "category": "Emoji Commits",
+        "icon": "$(shield)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.arquivoDoProjeto",
+        "title": "%cmd.arquivo%",
+        "category": "Emoji Commits",
+        "icon": "$(gear)",
+        "enablement": "gitOpenRepositoryCount != 0"
+      },
+      {
+        "command": "emojiCommits.emojiNoEditor",
+        "title": "%cmd.editor%",
+        "category": "Emoji Commits",
+        "icon": "$(smiley)"
+      }
+    ],
+    "submenus": [
+      {
+        "id": "emojiCommits.mais",
+        "label": "Emoji Commits"
       }
     ],
     "menus": {
@@ -70,9 +164,186 @@
         {
           "when": "scmProvider == git",
           "command": "extension.the-best-commited-for-vscode",
-          "group": "navigation"
+          "group": "navigation@1"
+        },
+        {
+          "when": "scmProvider == git",
+          "command": "emojiCommits.assistente",
+          "group": "navigation@2"
+        },
+        {
+          "when": "scmProvider == git",
+          "submenu": "emojiCommits.mais",
+          "group": "1_emoji@1"
+        }
+      ],
+      "emojiCommits.mais": [
+        {
+          "command": "emojiCommits.commitar",
+          "group": "1@1"
+        },
+        {
+          "command": "emojiCommits.reaproveitar",
+          "group": "1@2"
+        },
+        {
+          "command": "emojiCommits.coautores",
+          "group": "1@3"
+        },
+        {
+          "command": "emojiCommits.corrigirUltimo",
+          "group": "1@4"
+        },
+        {
+          "command": "emojiCommits.changelog",
+          "group": "2@1"
+        },
+        {
+          "command": "emojiCommits.proximaVersao",
+          "group": "2@2"
+        },
+        {
+          "command": "emojiCommits.relatorio",
+          "group": "2@3"
+        },
+        {
+          "command": "emojiCommits.gancho",
+          "group": "3@1"
+        },
+        {
+          "command": "emojiCommits.arquivoDoProjeto",
+          "group": "3@2"
         }
       ]
+    },
+    "keybindings": [
+      {
+        "command": "emojiCommits.assistente",
+        "key": "ctrl+alt+g",
+        "mac": "cmd+alt+g",
+        "when": "gitOpenRepositoryCount != 0"
+      }
+    ],
+    "jsonValidation": [
+      {
+        "fileMatch": ".emoji-commits.json",
+        "url": "./esquema.json"
+      }
+    ],
+    "configuration": {
+      "title": "Emoji Commits",
+      "properties": {
+        "emojiCommits.formato": {
+          "type": "string",
+          "default": "emoji-tipo",
+          "description": "%cfg.formato%",
+          "examples": [
+            "emoji-tipo",
+            "tipo-emoji",
+            "tipo",
+            "emoji",
+            "{tipo}{escopo}: {emoji} {assunto}"
+          ]
+        },
+        "emojiCommits.idioma": {
+          "type": "string",
+          "default": "automatico",
+          "description": "%cfg.idioma%",
+          "enum": [
+            "automatico",
+            "pt",
+            "en"
+          ]
+        },
+        "emojiCommits.limite": {
+          "type": "integer",
+          "default": 72,
+          "description": "%cfg.limite%",
+          "minimum": 30,
+          "maximum": 200
+        },
+        "emojiCommits.avisos": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.avisos%"
+        },
+        "emojiCommits.exigirTipo": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.exigir%"
+        },
+        "emojiCommits.escopos": {
+          "type": "array",
+          "default": [],
+          "description": "%cfg.escopos%",
+          "items": {
+            "type": "string"
+          }
+        },
+        "emojiCommits.perguntarCorpo": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.corpo%"
+        },
+        "emojiCommits.perguntarQuebra": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.quebra%"
+        },
+        "emojiCommits.perguntarReferencia": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.referencia%"
+        },
+        "emojiCommits.referenciaDoRamo": {
+          "type": "boolean",
+          "default": true,
+          "description": "%cfg.ramo%"
+        },
+        "emojiCommits.tipos": {
+          "type": "array",
+          "default": [],
+          "description": "%cfg.tipos%",
+          "items": {
+            "type": "object",
+            "required": [
+              "emoji",
+              "tipo"
+            ],
+            "properties": {
+              "emoji": {
+                "type": "string"
+              },
+              "tipo": {
+                "type": "string"
+              },
+              "descricao": {
+                "type": "string"
+              },
+              "en": {
+                "type": "string"
+              },
+              "busca": {
+                "type": "string"
+              },
+              "versao": {
+                "type": "string",
+                "enum": [
+                  "major",
+                  "minor",
+                  "patch",
+                  "none"
+                ]
+              }
+            }
+          }
+        },
+        "emojiCommits.somenteMeusTipos": {
+          "type": "boolean",
+          "default": false,
+          "description": "%cfg.somente%"
+        }
+      }
     }
   },
   "extensionDependencies": [
@@ -80,6 +351,7 @@
   ],
   "main": "./src/extension.js",
   "activationEvents": [
-    "onCommand:extension.the-best-commited-for-vscode"
+    "onLanguage:scminput",
+    "onLanguage:git-commit"
   ]
 }

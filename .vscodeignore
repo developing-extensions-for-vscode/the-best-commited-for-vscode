@@ -16,3 +16,4 @@ package-lock.json
 tsconfig.json
 prettier.config.js
 images/emoij-log.gif
+testes/**
